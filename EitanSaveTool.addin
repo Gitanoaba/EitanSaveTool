@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>EitanSaveTool</Name>
+    <Assembly>.\EitanSaveTool.dll</Assembly>
+    <AddInId>e481fcd5-abdd-4f83-ad06-f7ab2b5ca13f</AddInId>
+    <FullClassName>EitanSaveTool.App</FullClassName>
+    <Description>Saves the Revit file with the correct name inside the project folder on Dropbox.</Description>
+    <VendorId>Eitan</VendorId>
+    <VendorDescription>Eitan @ Qbiq</VendorDescription>
+  </AddIn>
+</RevitAddIns>

@@ -1,0 +1,9 @@
+C:\Users\Eitan\OneDrive\Escritorio\EITANSAVETOOL\bin\Debug\EitanSaveTool.dll
+C:\Users\Eitan\OneDrive\Escritorio\EITANSAVETOOL\bin\Debug\EitanSaveTool.pdb
+C:\Users\Eitan\OneDrive\Escritorio\EITANSAVETOOL\obj\Debug\EitanSaveTool.csproj.AssemblyReference.cache
+C:\Users\Eitan\OneDrive\Escritorio\EITANSAVETOOL\obj\Debug\EitanSaveTool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eitan\OneDrive\Escritorio\EITANSAVETOOL\obj\Debug\EitanSaveTool.AssemblyInfoInputs.cache
+C:\Users\Eitan\OneDrive\Escritorio\EITANSAVETOOL\obj\Debug\EitanSaveTool.AssemblyInfo.cs
+C:\Users\Eitan\OneDrive\Escritorio\EITANSAVETOOL\obj\Debug\EitanSaveTool.csproj.CoreCompileInputs.cache
+C:\Users\Eitan\OneDrive\Escritorio\EITANSAVETOOL\obj\Debug\EitanSaveTool.dll
+C:\Users\Eitan\OneDrive\Escritorio\EITANSAVETOOL\obj\Debug\EitanSaveTool.pdb
