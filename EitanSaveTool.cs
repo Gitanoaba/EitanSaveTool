@@ -203,6 +203,17 @@ namespace EitanSaveTool
                 listBox.Items.Add(Path.GetFileName(folder));
             listBox.SelectedIndex = 0;
 
+            void Confirm()
+            {
+                if (listBox.SelectedIndex < 0) return;
+                SelectedFolder = folders[listBox.SelectedIndex];
+                DialogResult = true;
+                Close();
+            }
+
+            listBox.MouseDoubleClick += (s, e) => Confirm();
+            listBox.KeyDown += (s, e) => { if (e.Key == System.Windows.Input.Key.Enter) Confirm(); };
+
             stack.Children.Add(listBox);
 
             var btn = new WpfButton
@@ -211,13 +222,7 @@ namespace EitanSaveTool
                 Padding = new Thickness(10, 5, 10, 5),
                 HorizontalAlignment = HorizontalAlignment.Right
             };
-            btn.Click += (s, e) =>
-            {
-                if (listBox.SelectedIndex < 0) return;
-                SelectedFolder = folders[listBox.SelectedIndex];
-                DialogResult = true;
-                Close();
-            };
+            btn.Click += (s, e) => Confirm();
             stack.Children.Add(btn);
 
             Content = stack;
