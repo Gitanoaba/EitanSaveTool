@@ -211,8 +211,7 @@ namespace EitanSaveTool
                 Close();
             }
 
-            listBox.MouseDoubleClick += (s, e) => Confirm();
-            listBox.KeyDown += (s, e) => { if (e.Key == System.Windows.Input.Key.Enter) Confirm(); };
+            listBox.PreviewMouseDoubleClick += (s, e) => { e.Handled = true; Confirm(); };
 
             stack.Children.Add(listBox);
 
@@ -220,7 +219,8 @@ namespace EitanSaveTool
             {
                 Content = "💾 Save here",
                 Padding = new Thickness(10, 5, 10, 5),
-                HorizontalAlignment = HorizontalAlignment.Right
+                HorizontalAlignment = HorizontalAlignment.Right,
+                IsDefault = true
             };
             btn.Click += (s, e) => Confirm();
             stack.Children.Add(btn);
